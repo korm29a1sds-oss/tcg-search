@@ -1,12 +1,12 @@
 {
  "batches": 9,
- "collected_at": "2026-11-30T12:39:17+09:00",
- "collected_at_kst": "2026-11-30 12:39",
- "date": "2026-11-30",
+ "collected_at": "2026-12-01T20:07:35+09:00",
+ "collected_at_kst": "2026-12-01 20:07",
+ "date": "2026-12-01",
  "diffs": {
   "new_related": [],
   "new_related_note": null,
-  "prev_date": "2026-11-29",
+  "prev_date": "2026-11-30",
   "rising": [],
   "seeds": {
    "AR확률": {
@@ -17,18 +17,18 @@
     "week_pct": null
    },
    "PSA10": {
-    "day_abs": 20,
-    "day_pct": 2.5,
+    "day_abs": 0,
+    "day_pct": 0.0,
     "total": 820,
     "week_abs": 0,
     "week_pct": 0.0
    },
    "RGB뮤": {
-    "day_abs": -10,
-    "day_pct": -0.2,
-    "total": 4900,
-    "week_abs": -700,
-    "week_pct": -12.5
+    "day_abs": -130,
+    "day_pct": -2.7,
+    "total": 4770,
+    "week_abs": -590,
+    "week_pct": -11.0
    },
    "SAR확률": {
     "day_abs": 0,
@@ -38,32 +38,32 @@
     "week_pct": 0.0
    },
    "TCG": {
-    "day_abs": 10,
-    "day_pct": 0.3,
-    "total": 3100,
-    "week_abs": 40,
-    "week_pct": 1.3
+    "day_abs": -60,
+    "day_pct": -1.9,
+    "total": 3040,
+    "week_abs": -90,
+    "week_pct": -2.9
    },
    "루피카드": {
-    "day_abs": -10,
-    "day_pct": -10.0,
+    "day_abs": 0,
+    "day_pct": 0.0,
     "total": 90,
-    "week_abs": 0,
-    "week_pct": 0.0
+    "week_abs": -10,
+    "week_pct": -10.0
    },
    "리자몽카드": {
-    "day_abs": 70,
-    "day_pct": 2.0,
-    "total": 3560,
-    "week_abs": 50,
-    "week_pct": 1.4
+    "day_abs": -10,
+    "day_pct": -0.3,
+    "total": 3550,
+    "week_abs": 120,
+    "week_pct": 3.5
    },
    "뮤카드": {
-    "day_abs": 20,
-    "day_pct": 2.3,
-    "total": 890,
-    "week_abs": 30,
-    "week_pct": 3.5
+    "day_abs": -20,
+    "day_pct": -2.2,
+    "total": 870,
+    "week_abs": 20,
+    "week_pct": 2.4
    },
    "빈티지포켓몬카드": {
     "day_abs": 0,
@@ -73,18 +73,18 @@
     "week_pct": -25.0
    },
    "원피스카드": {
-    "day_abs": 40,
-    "day_pct": 0.5,
-    "total": 7450,
-    "week_abs": -350,
-    "week_pct": -4.5
+    "day_abs": -110,
+    "day_pct": -1.5,
+    "total": 7340,
+    "week_abs": -250,
+    "week_pct": -3.3
    },
    "원피스카드게임": {
-    "day_abs": -50,
-    "day_pct": -1.7,
-    "total": 2830,
-    "week_abs": 20,
-    "week_pct": 0.7
+    "day_abs": -10,
+    "day_pct": -0.4,
+    "total": 2820,
+    "week_abs": 60,
+    "week_pct": 2.2
    },
    "원피스카드금지": {
     "day_abs": 0,
@@ -101,18 +101,18 @@
     "week_pct": null
    },
    "원피스카드박스": {
-    "day_abs": 0,
-    "day_pct": 0.0,
-    "total": 490,
-    "week_abs": -10,
-    "week_pct": -2.0
+    "day_abs": 10,
+    "day_pct": 2.0,
+    "total": 500,
+    "week_abs": 10,
+    "week_pct": 2.0
    },
    "원피스카드시세": {
-    "day_abs": 10,
-    "day_pct": 0.6,
-    "total": 1550,
-    "week_abs": -100,
-    "week_pct": -6.1
+    "day_abs": -10,
+    "day_pct": -0.6,
+    "total": 1540,
+    "week_abs": -80,
+    "week_pct": -4.9
    },
    "원피스카드패러렐": {
     "day_abs": 0,
@@ -122,176 +122,176 @@
     "week_pct": null
    },
    "원피스카드한글판": {
-    "day_abs": 10,
-    "day_pct": 16.7,
-    "total": 70,
-    "week_abs": 0,
-    "week_pct": 0.0
+    "day_abs": -10,
+    "day_pct": -14.3,
+    "total": 60,
+    "week_abs": -10,
+    "week_pct": -14.3
    },
    "원피스카드확률": {
-    "day_abs": 10,
-    "day_pct": null,
+    "day_abs": 0,
+    "day_pct": 0.0,
     "total": 10,
     "week_abs": 10,
     "week_pct": null
    },
    "잉어킹카드": {
-    "day_abs": 0,
-    "day_pct": 0.0,
-    "total": 420,
-    "week_abs": -50,
-    "week_pct": -10.6
+    "day_abs": -10,
+    "day_pct": -2.4,
+    "total": 410,
+    "week_abs": -30,
+    "week_pct": -6.8
    },
    "창해의칠걸": {
-    "day_abs": 0,
-    "day_pct": 0.0,
-    "total": 270,
+    "day_abs": -10,
+    "day_pct": -3.7,
+    "total": 260,
     "week_abs": -80,
-    "week_pct": -22.9
+    "week_pct": -23.5
    },
    "초판리자몽": {
-    "day_abs": -10,
-    "day_pct": -1.2,
-    "total": 790,
-    "week_abs": 0,
-    "week_pct": 0.0
+    "day_abs": -20,
+    "day_pct": -2.5,
+    "total": 770,
+    "week_abs": -20,
+    "week_pct": -2.5
    },
    "트레이딩카드": {
-    "day_abs": 10,
-    "day_pct": 1.0,
+    "day_abs": 0,
+    "day_pct": 0.0,
     "total": 1020,
     "week_abs": -30,
     "week_pct": -2.9
    },
    "포켓몬30주년": {
-    "day_abs": -1090,
-    "day_pct": -3.4,
-    "total": 30730,
-    "week_abs": -12680,
-    "week_pct": -29.2
+    "day_abs": -1520,
+    "day_pct": -4.9,
+    "total": 29210,
+    "week_abs": -11760,
+    "week_pct": -28.7
    },
    "포켓몬카드": {
-    "day_abs": 1900,
-    "day_pct": 1.1,
-    "total": 176100,
-    "week_abs": -2400,
-    "week_pct": -1.3
+    "day_abs": -1900,
+    "day_pct": -1.1,
+    "total": 174200,
+    "week_abs": -1400,
+    "week_pct": -0.8
    },
    "포켓몬카드30주년": {
-    "day_abs": -100,
-    "day_pct": -0.3,
-    "total": 36080,
-    "week_abs": -3320,
-    "week_pct": -8.4
+    "day_abs": -550,
+    "day_pct": -1.5,
+    "total": 35530,
+    "week_abs": -2790,
+    "week_pct": -7.3
    },
    "포켓몬카드PSA": {
-    "day_abs": -10,
-    "day_pct": -2.5,
-    "total": 390,
-    "week_abs": -30,
-    "week_pct": -7.1
-   },
-   "포켓몬카드UR": {
-    "day_abs": 0,
-    "day_pct": 0.0,
+    "day_abs": 10,
+    "day_pct": 2.6,
     "total": 400,
     "week_abs": -10,
     "week_pct": -2.4
    },
+   "포켓몬카드UR": {
+    "day_abs": -10,
+    "day_pct": -2.5,
+    "total": 390,
+    "week_abs": -10,
+    "week_pct": -2.5
+   },
    "포켓몬카드감정": {
-    "day_abs": 20,
-    "day_pct": 6.2,
+    "day_abs": 0,
+    "day_pct": 0.0,
     "total": 340,
     "week_abs": 20,
     "week_pct": 6.2
    },
    "포켓몬카드게임": {
-    "day_abs": 130,
-    "day_pct": 1.4,
-    "total": 9350,
-    "week_abs": -140,
-    "week_pct": -1.5
+    "day_abs": 90,
+    "day_pct": 1.0,
+    "total": 9440,
+    "week_abs": 150,
+    "week_pct": 1.6
    },
    "포켓몬카드등급": {
-    "day_abs": 40,
-    "day_pct": 0.4,
-    "total": 9910,
-    "week_abs": -570,
-    "week_pct": -5.4
+    "day_abs": -170,
+    "day_pct": -1.7,
+    "total": 9740,
+    "week_abs": -520,
+    "week_pct": -5.1
    },
    "포켓몬카드박스": {
-    "day_abs": 190,
-    "day_pct": 2.0,
-    "total": 9590,
-    "week_abs": -40,
-    "week_pct": -0.4
+    "day_abs": -90,
+    "day_pct": -0.9,
+    "total": 9500,
+    "week_abs": 100,
+    "week_pct": 1.1
    },
    "포켓몬카드보관": {
-    "day_abs": 10,
-    "day_pct": 1.1,
-    "total": 940,
+    "day_abs": -20,
+    "day_pct": -2.1,
+    "total": 920,
     "week_abs": -60,
-    "week_pct": -6.0
+    "week_pct": -6.1
    },
    "포켓몬카드슬리브": {
-    "day_abs": 20,
-    "day_pct": 0.6,
-    "total": 3110,
-    "week_abs": -190,
-    "week_pct": -5.8
+    "day_abs": -50,
+    "day_pct": -1.6,
+    "total": 3060,
+    "week_abs": -170,
+    "week_pct": -5.3
    },
    "포켓몬카드시세": {
-    "day_abs": -10,
-    "day_pct": -0.1,
-    "total": 17810,
-    "week_abs": -1730,
-    "week_pct": -8.9
+    "day_abs": -390,
+    "day_pct": -2.2,
+    "total": 17420,
+    "week_abs": -1640,
+    "week_pct": -8.6
    },
    "포켓몬카드영문판": {
     "day_abs": 0,
     "day_pct": 0.0,
     "total": 230,
-    "week_abs": 0,
-    "week_pct": 0.0
+    "week_abs": -10,
+    "week_pct": -4.2
    },
    "포켓몬카드예약": {
-    "day_abs": -10,
-    "day_pct": -20.0,
-    "total": 40,
-    "week_abs": -20,
-    "week_pct": -33.3
-   },
-   "포켓몬카드일본판": {
-    "day_abs": 30,
-    "day_pct": 1.3,
-    "total": 2420,
-    "week_abs": 50,
-    "week_pct": 2.1
-   },
-   "포켓몬카드정가": {
     "day_abs": 0,
     "day_pct": 0.0,
-    "total": 620,
-    "week_abs": 0,
-    "week_pct": 0.0
+    "total": 40,
+    "week_abs": -10,
+    "week_pct": -20.0
+   },
+   "포켓몬카드일본판": {
+    "day_abs": 10,
+    "day_pct": 0.4,
+    "total": 2430,
+    "week_abs": 70,
+    "week_pct": 3.0
+   },
+   "포켓몬카드정가": {
+    "day_abs": 10,
+    "day_pct": 1.6,
+    "total": 630,
+    "week_abs": 20,
+    "week_pct": 3.3
    },
    "포켓몬카드크림": {
-    "day_abs": 20,
-    "day_pct": 3.8,
-    "total": 550,
-    "week_abs": 40,
-    "week_pct": 7.8
+    "day_abs": -10,
+    "day_pct": -1.8,
+    "total": 540,
+    "week_abs": 30,
+    "week_pct": 5.9
    },
    "포켓몬카드프로모": {
-    "day_abs": 10,
-    "day_pct": 7.1,
-    "total": 150,
+    "day_abs": -10,
+    "day_pct": -6.7,
+    "total": 140,
     "week_abs": 0,
     "week_pct": 0.0
    },
    "포켓몬카드한글판": {
-    "day_abs": 10,
-    "day_pct": 5.9,
+    "day_abs": 0,
+    "day_pct": 0.0,
     "total": 180,
     "week_abs": 10,
     "week_pct": 5.9
@@ -300,21 +300,21 @@
     "day_abs": 0,
     "day_pct": 0.0,
     "total": 40,
-    "week_abs": -10,
-    "week_pct": -20.0
+    "week_abs": 0,
+    "week_pct": 0.0
    },
    "피카츄카드": {
-    "day_abs": -10,
-    "day_pct": -0.4,
-    "total": 2830,
-    "week_abs": -90,
-    "week_pct": -3.1
+    "day_abs": -70,
+    "day_pct": -2.5,
+    "total": 2760,
+    "week_abs": -100,
+    "week_pct": -3.5
    }
   },
-  "week_date": "2026-11-23"
+  "week_date": "2026-11-24"
  },
  "failed_seeds": [],
- "history_days": 62,
+ "history_days": 63,
  "missing_seeds": [],
  "no_data_seeds": [],
  "ok_batches": 9,
@@ -322,9 +322,9 @@
   "MLB카드": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 100,
+   "mobile": 90,
    "pc": 30,
-   "total": 130
+   "total": 120
   },
   "NBA농구카드": {
    "compIdx": "중간",
@@ -337,8 +337,8 @@
   "NBA카드": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 490,
-   "pc": 100,
+   "mobile": 480,
+   "pc": 110,
    "total": 590
   },
   "NBA카드박스": {
@@ -374,8 +374,8 @@
    "compIdx": "높음",
    "has_lt10": false,
    "mobile": 140,
-   "pc": 10,
-   "total": 150
+   "pc": 20,
+   "total": 160
   },
   "등급카드": {
    "compIdx": "중간",
@@ -425,9 +425,9 @@
   "스포츠카드": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 520,
+   "mobile": 510,
    "pc": 140,
-   "total": 660
+   "total": 650
   },
   "스포츠카드매장": {
    "compIdx": "중간",
@@ -440,9 +440,9 @@
   "스포츠카드샵": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 100,
+   "mobile": 90,
    "pc": 20,
-   "total": 120
+   "total": 110
   },
   "스포츠카드슬리브": {
    "compIdx": "낮음",
@@ -473,16 +473,16 @@
   "야구카드": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 1530,
+   "mobile": 1480,
    "pc": 170,
-   "total": 1700
+   "total": 1650
   },
   "오타니카드": {
    "compIdx": "중간",
    "has_lt10": false,
    "mobile": 100,
-   "pc": 10,
-   "total": 110
+   "pc": 20,
+   "total": 120
   },
   "원피스2탄": {
    "compIdx": "높음",
@@ -510,9 +510,9 @@
   "유희왕카드": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 3280,
+   "mobile": 3220,
    "pc": 940,
-   "total": 4220
+   "total": 4160
   },
   "유희왕카드게임": {
    "compIdx": "중간",
@@ -554,9 +554,9 @@
   "카드쉘": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 1080,
-   "pc": 480,
-   "total": 1560
+   "mobile": 1070,
+   "pc": 470,
+   "total": 1540
   },
   "카드용품": {
    "compIdx": "높음",
@@ -577,24 +577,24 @@
   "파니니축구카드": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 1000,
+   "mobile": 990,
    "pc": 70,
-   "total": 1070
+   "total": 1060
   },
   "포켓몬노트": {
    "compIdx": "높음",
    "has_lt10": true,
-   "mobile": 30,
+   "mobile": 40,
    "pc": 0,
    "pc_lt10": true,
-   "total": 30
+   "total": 40
   },
   "포켓몬문구세트": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 290,
+   "mobile": 300,
    "pc": 50,
-   "total": 340
+   "total": 350
   },
   "포켓몬스터문구": {
    "compIdx": "낮음",
@@ -607,37 +607,37 @@
   "포켓몬스터선물": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 110,
+   "mobile": 120,
    "pc": 30,
-   "total": 140
+   "total": 150
   },
   "포켓몬스터스티커": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 530,
+   "mobile": 520,
    "pc": 40,
-   "total": 570
+   "total": 560
   },
   "포켓몬스터장난감": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 500,
+   "mobile": 520,
    "pc": 70,
-   "total": 570
+   "total": 590
   },
   "포켓몬스터저금통": {
    "compIdx": "높음",
    "has_lt10": true,
-   "mobile": 40,
+   "mobile": 50,
    "pc": 0,
    "pc_lt10": true,
-   "total": 40
+   "total": 50
   },
   "포켓몬스터카드": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 1980,
-   "pc": 470,
+   "mobile": 1970,
+   "pc": 480,
    "total": 2450
   },
   "포켓몬스터카드등급": {
@@ -659,23 +659,23 @@
   "포켓몬스터필통": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 90,
+   "mobile": 100,
    "pc": 10,
-   "total": 100
+   "total": 110
   },
   "포켓몬스티커": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 3070,
-   "pc": 4040,
-   "total": 7110
+   "mobile": 3050,
+   "pc": 3980,
+   "total": 7030
   },
   "포켓몬장난감": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 2140,
-   "pc": 250,
-   "total": 2390
+   "mobile": 2210,
+   "pc": 270,
+   "total": 2480
   },
   "포켓몬카드그레이딩": {
    "compIdx": "중간",
@@ -687,23 +687,23 @@
   "포켓몬카드사이트": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 460,
+   "mobile": 450,
    "pc": 60,
-   "total": 520
+   "total": 510
   },
   "포켓몬카드수집": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 190,
+   "mobile": 200,
    "pc": 40,
-   "total": 230
+   "total": 240
   },
   "포켓몬카드카페": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 1960,
+   "mobile": 1890,
    "pc": 160,
-   "total": 2120
+   "total": 2050
   },
   "포켓몬펜": {
    "compIdx": "높음",
@@ -799,9 +799,9 @@
   "RGB뮤": {
    "compIdx": "낮음",
    "has_lt10": false,
-   "mobile": 4400,
-   "pc": 500,
-   "total": 4900
+   "mobile": 4280,
+   "pc": 490,
+   "total": 4770
   },
   "SAR확률": {
    "compIdx": "낮음",
@@ -814,9 +814,9 @@
   "TCG": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 2140,
+   "mobile": 2080,
    "pc": 960,
-   "total": 3100
+   "total": 3040
   },
   "루피카드": {
    "compIdx": "높음",
@@ -828,16 +828,16 @@
   "리자몽카드": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 3270,
+   "mobile": 3260,
    "pc": 290,
-   "total": 3560
+   "total": 3550
   },
   "뮤카드": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 850,
+   "mobile": 830,
    "pc": 40,
-   "total": 890
+   "total": 870
   },
   "빈티지포켓몬카드": {
    "compIdx": "중간",
@@ -849,16 +849,16 @@
   "원피스카드": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 5900,
-   "pc": 1550,
-   "total": 7450
+   "mobile": 5800,
+   "pc": 1540,
+   "total": 7340
   },
   "원피스카드게임": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 2000,
-   "pc": 830,
-   "total": 2830
+   "mobile": 1980,
+   "pc": 840,
+   "total": 2820
   },
   "원피스카드금지": {
    "compIdx": "높음",
@@ -882,15 +882,15 @@
    "compIdx": "높음",
    "has_lt10": false,
    "mobile": 370,
-   "pc": 120,
-   "total": 490
+   "pc": 130,
+   "total": 500
   },
   "원피스카드시세": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 1230,
+   "mobile": 1220,
    "pc": 320,
-   "total": 1550
+   "total": 1540
   },
   "원피스카드패러렐": {
    "compIdx": "높음",
@@ -904,9 +904,9 @@
   "원피스카드한글판": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 60,
+   "mobile": 50,
    "pc": 10,
-   "total": 70
+   "total": 60
   },
   "원피스카드확률": {
    "compIdx": "낮음",
@@ -919,23 +919,23 @@
   "잉어킹카드": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 340,
+   "mobile": 330,
    "pc": 80,
-   "total": 420
+   "total": 410
   },
   "창해의칠걸": {
    "compIdx": "낮음",
    "has_lt10": false,
-   "mobile": 210,
+   "mobile": 200,
    "pc": 60,
-   "total": 270
+   "total": 260
   },
   "초판리자몽": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 730,
+   "mobile": 710,
    "pc": 60,
-   "total": 790
+   "total": 770
   },
   "트레이딩카드": {
    "compIdx": "높음",
@@ -947,37 +947,37 @@
   "포켓몬30주년": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 28500,
-   "pc": 2230,
-   "total": 30730
+   "mobile": 27000,
+   "pc": 2210,
+   "total": 29210
   },
   "포켓몬카드": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 151200,
-   "pc": 24900,
-   "total": 176100
+   "mobile": 149100,
+   "pc": 25100,
+   "total": 174200
   },
   "포켓몬카드30주년": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 32300,
-   "pc": 3780,
-   "total": 36080
+   "mobile": 31700,
+   "pc": 3830,
+   "total": 35530
   },
   "포켓몬카드PSA": {
    "compIdx": "중간",
    "has_lt10": false,
    "mobile": 360,
-   "pc": 30,
-   "total": 390
+   "pc": 40,
+   "total": 400
   },
   "포켓몬카드UR": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 370,
+   "mobile": 360,
    "pc": 30,
-   "total": 400
+   "total": 390
   },
   "포켓몬카드감정": {
    "compIdx": "중간",
@@ -989,44 +989,44 @@
   "포켓몬카드게임": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 8000,
-   "pc": 1350,
-   "total": 9350
+   "mobile": 8070,
+   "pc": 1370,
+   "total": 9440
   },
   "포켓몬카드등급": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 9090,
+   "mobile": 8920,
    "pc": 820,
-   "total": 9910
+   "total": 9740
   },
   "포켓몬카드박스": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 8830,
-   "pc": 760,
-   "total": 9590
+   "mobile": 8730,
+   "pc": 770,
+   "total": 9500
   },
   "포켓몬카드보관": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 810,
+   "mobile": 790,
    "pc": 130,
-   "total": 940
+   "total": 920
   },
   "포켓몬카드슬리브": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 2690,
-   "pc": 420,
-   "total": 3110
+   "mobile": 2650,
+   "pc": 410,
+   "total": 3060
   },
   "포켓몬카드시세": {
    "compIdx": "높음",
    "has_lt10": false,
-   "mobile": 15900,
-   "pc": 1910,
-   "total": 17810
+   "mobile": 15500,
+   "pc": 1920,
+   "total": 17420
   },
   "포켓몬카드영문판": {
    "compIdx": "중간",
@@ -1046,29 +1046,29 @@
    "compIdx": "중간",
    "has_lt10": false,
    "mobile": 2200,
-   "pc": 220,
-   "total": 2420
+   "pc": 230,
+   "total": 2430
   },
   "포켓몬카드정가": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 550,
+   "mobile": 560,
    "pc": 70,
-   "total": 620
+   "total": 630
   },
   "포켓몬카드크림": {
    "compIdx": "낮음",
    "has_lt10": false,
    "mobile": 470,
-   "pc": 80,
-   "total": 550
+   "pc": 70,
+   "total": 540
   },
   "포켓몬카드프로모": {
    "compIdx": "중간",
    "has_lt10": false,
    "mobile": 130,
-   "pc": 20,
-   "total": 150
+   "pc": 10,
+   "total": 140
   },
   "포켓몬카드한글판": {
    "compIdx": "중간",
@@ -1088,9 +1088,9 @@
   "피카츄카드": {
    "compIdx": "중간",
    "has_lt10": false,
-   "mobile": 2570,
-   "pc": 260,
-   "total": 2830
+   "mobile": 2490,
+   "pc": 270,
+   "total": 2760
   }
  },
  "status": "ok"
